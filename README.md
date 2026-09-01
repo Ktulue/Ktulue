@@ -39,10 +39,10 @@ A personal fantasy football tool for my own league. It reads my Yahoo fantasy da
 
 ## Toolbox
 
-**Languages:** C#, TypeScript, SQL, Go, Rust, Shell
-**Frameworks:** .NET / Blazor / ASP.NET MVC, Angular, Next.js
-**Data:** SQL Server, MongoDB, EF Core, ETL/SSIS, Azure Data Factory
-**Practice:** REST API design, large-scale agile, code review & mentorship, technical writing
+**Languages:** C#, TypeScript, SQL, Go, Rust, Shell<br>
+**Frameworks:** .NET / Blazor / ASP.NET MVC, Angular, Next.js<br>
+**Data:** SQL Server, MongoDB, EF Core, ETL/SSIS, Azure Data Factory<br>
+**Practice:** REST API design, large-scale agile, code review & mentorship, technical writing<br>
 
 ---
 
