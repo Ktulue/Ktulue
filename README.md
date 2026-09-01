@@ -33,7 +33,7 @@ Where I experiment with new languages and scratch my own itches:
 
 **FFP — Fantasy Football Picker** · *Next.js / TypeScript / Electron*
 
-A personal fantasy football tool for my own league. It reads my Yahoo fantasy data — rosters, players, matchups, and scoring — through the Yahoo Fantasy Sports API (read-only) to help with start/sit and waiver decisions. Single-user, single-league, personal use. My current playground for OAuth flows and working with a third-party sports API end to end.
+A personal fantasy football tool for my own league. It reads my Yahoo fantasy data — rosters, players, matchups, and scoring — through the Yahoo Fantasy Sports API (read-only) to help with draft, start/sit and waiver decisions. Single-user, single-league, personal use. My current playground for OAuth flows and working with a third-party sports API end to end.
 
 ---
 
